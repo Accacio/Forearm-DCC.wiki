@@ -33,3 +33,9 @@ Where B is the value you wrote in #3, D/E what you wrote respectively in the las
 Then send '-1' to exit to elbow calibration menu.
 
 ***
+
+###Testing Calibration
+
+lipsum mimimi
+
+***

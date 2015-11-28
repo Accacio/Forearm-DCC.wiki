@@ -1,1 +1,35 @@
-# Elbow Angle Calibration
+After pressing 'c' to calibration, press 'e' to elbow angle calibration.
+Then you'll be asked in a menu what you want to do.
+
+The option number 1 is to acquire data to calibration, the number 2 is to test the values. -1 exits the elbow menu to the general calibration menu.
+
+***
+
+###Menu 1 - Acquiring Data
+
+After pressing 1, you will make the following routine
+
+1. Send '0'
+2. Turn the turnbuckles until the cable is with enough tension and the angle measured in the protractor is 40º
+3. Write down the Vpot value printed in the output
+4. Send a value (usually between '40' and '50') **TAKE NOTE MAXIMUM POSSIBLE EXTENSION OF MOTOR PISTON**
+5. If after descending angle is not 120º, send a lesser value, until angle is lesser than 120º and go to step 4 using a different value than used in previous tries
+6. Write down the last value you sent and the Vpot value printed in the output
+7. Send a value till angle measured in protractor is greater than 120º **TAKE NOTE MAXIMUM POSSIBLE EXTENSION OF MOTOR PISTON**
+8. Send a value (usually between '40' and '50') **TAKE NOTE MAXIMUM POSSIBLE EXTENSION OF MOTOR PISTON**
+9. If after ascending angle is not 120º, send a greater value, until angle is greater than 120º and go to step 8 using a different value than used in previous tries
+10. Write down the last value you sent and the Vpot value printed in the output
+
+Using the values you wrote down is possible to create a table
+
+| PWM 	| Vpot 	| Angle 	|
+|-----	|------	|-------	|
+|  0  	|   B  	|   40  	|
+|  D  	|   E  	|  120d 	|
+|  G  	|   H  	|  120s 	|
+
+Where B is the value you wrote in #3, D/E what you wrote respectively in the last time you made step #4 and G/H  what you wrote respectively in the last time you made step #8.
+
+Then send '-1' to exit to elbow calibration menu.
+
+***

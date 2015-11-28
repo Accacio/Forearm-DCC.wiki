@@ -1,11 +1,11 @@
 After pressing 'c' to calibration, press 'e' to elbow angle calibration.
 Then you'll be asked in a menu what you want to do.
 
-The option number [[1 is to acquire data to calibration|#Menu 1 - Acquiring Data]], the number 2 is to test the values. -1 exits the elbow menu to the general calibration menu.
+The option number [[1 is to acquire data to calibration|#acquiring-data]], the number 2 is to test the values. -1 exits the elbow menu to the general calibration menu.
 
 ***
 
-###Menu 1 - Acquiring Data
+###Acquiring Data
 
 After pressing 1, you will make the following routine
 

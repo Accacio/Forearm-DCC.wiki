@@ -36,6 +36,6 @@ Then send '-1' to exit to elbow calibration menu.
 
 ###Testing Calibration
 
-lipsum mimimi
+After pressing 1, write G,D,120,40,H,E,B,"desired_angle" to test the calibration.
 
 ***

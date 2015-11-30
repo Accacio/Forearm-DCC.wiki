@@ -26,7 +26,7 @@ Using the values you wrote down is possible to create a table
 |-----	|------	|-------	|
 |  0  	|   B  	|   40  	|
 |  D  	|   E  	|  120d 	|
-|  G  	|   H  	|  120s 	|
+|  G  	|   H  	|  120a 	|
 
 Where B is the value you wrote in #3, D/E what you wrote respectively in the last time you made step #4 and G/H  what you wrote respectively in the last time you made step #8.
 

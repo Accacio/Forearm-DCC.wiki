@@ -42,10 +42,10 @@ Then send '-1' to exit to elbow calibration menu.
 
 ***
 
-###Changing Data in Arduino program
+##Changing Data in Arduino program
 
 
-In arm_tests.ino change the values you have found in calibration
+In _arm_tests.ino_ change the values you have found in calibration
 
 \#define FULL_OPEN_ELBOW  **G**
 

@@ -41,3 +41,24 @@ After pressing 2, write G,D,120,40,H,E,B,"desired_angle" to test the calibration
 Then send '-1' to exit to elbow calibration menu.
 
 ***
+
+###Changing Data in Arduino program
+
+
+In arm_tests.ino change the values you have found in calibration
+
+\#define FULL_OPEN_ELBOW  **G**
+
+\#define FULL_OPEN_COMPEN  **D-G**
+
+\#define FULL_CLOSE_ELBOW   0
+
+\#define MAX_ELBOW_ANGLE 120*PI/180
+
+\#define MIN_ELBOW_ANGLE 40*PI/180
+
+\#define ANGLE_VPOT_MAX    **H**
+     
+\#define ANGLE_VPOT_COMPEN  **E-H**
+
+\#define ANGLE_VPOT_MIN   **B**

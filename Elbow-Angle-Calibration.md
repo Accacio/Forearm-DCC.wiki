@@ -36,6 +36,8 @@ Then send '-1' to exit to elbow calibration menu.
 
 ###Testing Calibration
 
-After pressing 1, write G,D,120,40,H,E,B,"desired_angle" to test the calibration.
+After pressing 2, write G,D,120,40,H,E,B,"desired_angle" to test the calibration.
+
+Then send '-1' to exit to elbow calibration menu.
 
 ***

@@ -28,7 +28,7 @@ Using the values you wrote down is possible to create a table
 |  D  	|   E  	|  120d 	|
 |  G  	|   H  	|  120a 	|
 
-Where B is the value you wrote in #3, D/E what you wrote respectively in the last time you made step #4 and G/H  what you wrote respectively in the last time you made step #8.
+Where B is the value you wrote in #3, D/E what you wrote/read respectively in the last time you made step #4 and G/H  what you wrote/read respectively in the last time you made step #8.
 
 Then send '-1' to exit to elbow calibration menu.
 

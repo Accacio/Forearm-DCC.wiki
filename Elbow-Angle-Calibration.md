@@ -66,9 +66,9 @@ In _arm_tests.ino_ change the values you have found in calibration
 ***
 ##Changing Data in Arduino program (NEW VERSION)
 
-After pressing 3, write G,D-G,120,40,H,E-H,B or send '-1' to exit
+After pressing 3, send G,D-G,120,40,H,E-H,B or send '-1' to exit
 
 Then you will be prompted if you are sure of these values. If you are send 'y'.
 Don't worry if you wrote wrong values, just send 'n' and rewrite they calmly.
 
-After sending 'y' you will be back to the elbow calibration menu.
+After sending 'y' you will be alerted that the values were saved and loaded to the system, then you will be back to the elbow calibration menu.

@@ -42,7 +42,7 @@ Then send '-1' to exit to elbow calibration menu.
 
 ***
 
-##Changing Data in Arduino program
+##Changing Data in Arduino program (OLD VERSION)
 
 
 In _arm_tests.ino_ change the values you have found in calibration
@@ -62,3 +62,13 @@ In _arm_tests.ino_ change the values you have found in calibration
 \#define ANGLE_VPOT_COMPEN  **E-H**
 
 \#define ANGLE_VPOT_MIN   **B**
+
+***
+##Changing Data in Arduino program (NEW VERSION)
+
+After pressing 3, write G,D-G,120,40,H,E-H,B or send '-1' to exit
+
+Then you will be prompted if you are sure of these values. If you are send 'y'.
+Don't worry if you wrote wrong values, just send 'n' and rewrite they calmly.
+
+After sending 'y' you will be back to the elbow calibration menu.

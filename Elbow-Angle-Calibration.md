@@ -25,8 +25,8 @@ Using the values you wrote down is possible to create a table
 | PWM 	| Vpot 	| Angle 	|
 |-----	|------	|-------	|
 |  0  	|   B  	|   40  	|
-|  D  	|   E  	|  120d 	|
-|  G  	|   H  	|  120a 	|
+|  D  	|   E  	|  120 _descending_ 	|
+|  G  	|   H  	|  120 _ascending_ 	|
 
 Where B is the value you wrote in #3, D/E what you wrote/read respectively in the last time you made step #4 and G/H  what you wrote/read respectively in the last time you made step #8.
 

@@ -65,7 +65,7 @@ In _arm_tests.ino_ change the values you have found in calibration
 
 ***
  ---> 
-##Saving Parameters in Arduino EEEPROM 
+###Saving Parameters in Arduino EEEPROM 
 
 After pressing 3, send G,D,120,40,H,E,B or send '-1' to exit
 
@@ -74,6 +74,6 @@ Then you will be prompted if you are sure of these values. Don't worry if you wr
 After sending 'y' you will be alerted that the values were saved and loaded to the system, then you will be back to the elbow calibration menu.
 
 ***
-##Reading the parameters already saved in Arduino EEEPROM 
+###Reading the parameters already saved in Arduino EEEPROM 
 
 After pressing 4, you will see the parameters saved in the EEEPROM.

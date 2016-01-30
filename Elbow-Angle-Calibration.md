@@ -1,7 +1,11 @@
 After pressing 'c' to calibration, press 'e' to elbow angle calibration.
 Then you'll be asked in a menu what you want to do.
 
-The option number [1](#acquiring-data)  is to acquire data to calibration, the number 2 is to test the values. the number 3 to save data in EEEPROM, and number 4 to read the data in EEEPROM, -1 exits the elbow menu to the general calibration menu.
+The option number [1](#acquiring-data)  is to acquire data to calibration;<br>
+the number [2](#testing-calibration) is to test the values;<br>
+the number [3](#saving-parameters-in-arduino-eeeprom) to save data in EEEPROM;<br>
+and number [4](#reading-the-parameters-already-saved-in-arduino-eeeprom) to read the data in EEEPROM;<br>
+-1 exits the elbow menu to the general calibration menu.
 
 ***
 
@@ -65,7 +69,7 @@ In _arm_tests.ino_ change the values you have found in calibration
 
 ***
  ---> 
-###Saving Parameters in Arduino EEEPROM 
+###Saving Parameters In Arduino EEEPROM 
 
 After pressing 3, send G,D,120,40,H,E,B or send '-1' to exit
 
@@ -74,6 +78,7 @@ Then you will be prompted if you are sure of these values. Don't worry if you wr
 After sending 'y' you will be alerted that the values were saved and loaded to the system, then you will be back to the elbow calibration menu.
 
 ***
-###Reading the parameters already saved in Arduino EEEPROM 
+###Reading the Parameters Already Saved In Arduino EEEPROM 
 
 After pressing 4, you will see the parameters saved in the EEEPROM.
+
